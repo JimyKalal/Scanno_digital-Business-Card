@@ -1,0 +1,191 @@
+[
+    {
+      "id": "layout-001",
+      "name": "Left Bar Split",
+      "category": "standard_split",
+      "canvas": { "width": 320, "height": 450 },
+      "layers": [
+        { "id": "decoration", "type": "decoration", "z": 0, "locked": true },
+        { "id": "logo",       "type": "image",       "z": 1, "x": 230, "y": 16, "w": 74, "h": 30, "field": "logo_url", "collapsible": true },
+        { "id": "avatar",     "type": "avatar",       "z": 2, "x": 16,  "y": 16, "w": 56, "h": 56, "field": "avatar_url", "collapsible": false },
+        { "id": "name",       "type": "text",         "z": 3, "x": 84,  "y": 16, "w": 140, "field": "full_name",  "collapsible": false },
+        { "id": "job_title",  "type": "text",         "z": 4, "x": 84,  "y": 42, "w": 140, "field": "job_title",  "collapsible": true  },
+        { "id": "company",    "type": "text",         "z": 5, "x": 84,  "y": 60, "w": 140, "field": "company",    "collapsible": true  },
+        { "id": "divider",    "type": "divider",      "z": 6, "x": 16,  "y": 88, "w": 288, "locked": true },
+        { "id": "email",      "type": "contact_row",  "z": 7, "x": 16,  "y": 100,"w": 288, "field": "email",      "collapsible": true  },
+        { "id": "phone",      "type": "contact_row",  "z": 8, "x": 16,  "y": 122,"w": 288, "field": "phone",      "collapsible": true  },
+        { "id": "website",    "type": "contact_row",  "z": 9, "x": 16,  "y": 144,"w": 288, "field": "website",    "collapsible": true  },
+        { "id": "socials",    "type": "social_group", "z": 10,"x": 16,  "y": 178,"w": 288, "collapsible": true, "max_items": 6 }
+      ]
+    },
+    {
+      "id": "layout-002",
+      "name": "Top Header Block",
+      "category": "header_block",
+      "canvas": { "width": 320, "height": 450 },
+      "layers": [
+        { "id": "decoration", "type": "decoration",   "z": 0, "locked": true },
+        { "id": "logo",       "type": "image",        "z": 1, "x": 224, "y": 12, "w": 80, "h": 28, "field": "logo_url", "collapsible": true },
+        { "id": "avatar",     "type": "avatar",       "z": 2, "x": 16,  "y": 28, "w": 60, "h": 60, "field": "avatar_url", "collapsible": false },
+        { "id": "name",       "type": "text",         "z": 3, "x": 90,  "y": 58, "w": 214, "field": "full_name", "collapsible": false },
+        { "id": "job_title",  "type": "text",         "z": 4, "x": 90,  "y": 80, "w": 214, "field": "job_title", "collapsible": true  },
+        { "id": "company",    "type": "text",         "z": 5, "x": 90,  "y": 96, "w": 214, "field": "company",   "collapsible": true  },
+        { "id": "divider",    "type": "divider",      "z": 6, "x": 16,  "y": 116,"w": 288, "locked": true },
+        { "id": "email",      "type": "contact_row",  "z": 7, "x": 16,  "y": 128,"w": 288, "field": "email",     "collapsible": true  },
+        { "id": "phone",      "type": "contact_row",  "z": 8, "x": 16,  "y": 150,"w": 288, "field": "phone",     "collapsible": true  },
+        { "id": "website",    "type": "contact_row",  "z": 9, "x": 16,  "y": 172,"w": 288, "field": "website",   "collapsible": true  },
+        { "id": "socials",    "type": "social_group", "z": 10,"x": 16,  "y": 206,"w": 288, "collapsible": true, "max_items": 6 }
+      ]
+    },
+    {
+      "id": "layout-003",
+      "name": "Two Column Split",
+      "category": "two_column",
+      "canvas": { "width": 320, "height": 450 },
+      "layers": [
+        { "id": "decoration", "type": "decoration",   "z": 0, "locked": true },
+        { "id": "avatar",     "type": "avatar",       "z": 1, "x": 14,  "y": 20, "w": 68, "h": 68, "field": "avatar_url", "collapsible": false },
+        { "id": "company",    "type": "text",         "z": 2, "x": 6,   "y": 100,"w": 88, "field": "company",    "collapsible": true  },
+        { "id": "socials",    "type": "social_group", "z": 3, "x": 8,   "y": 130,"w": 88, "collapsible": true, "max_items": 4 },
+        { "id": "col_divider","type": "shape_rect",   "z": 4, "x": 100, "y": 16, "w": 1,  "h": 210, "locked": true },
+        { "id": "logo",       "type": "image",        "z": 5, "x": 224, "y": 14, "w": 80, "h": 28, "field": "logo_url", "collapsible": true },
+        { "id": "name",       "type": "text",         "z": 6, "x": 112, "y": 20, "w": 192, "field": "full_name", "collapsible": false },
+        { "id": "job_title",  "type": "text",         "z": 7, "x": 112, "y": 48, "w": 192, "field": "job_title", "collapsible": true  },
+        { "id": "divider",    "type": "divider",      "z": 8, "x": 112, "y": 72, "w": 192, "locked": true },
+        { "id": "email",      "type": "contact_row",  "z": 9, "x": 112, "y": 84, "w": 192, "field": "email",     "collapsible": true  },
+        { "id": "phone",      "type": "contact_row",  "z": 10,"x": 112, "y": 106,"w": 192, "field": "phone",     "collapsible": true  },
+        { "id": "website",    "type": "contact_row",  "z": 11,"x": 112, "y": 128,"w": 192, "field": "website",   "collapsible": true  }
+      ]
+    },
+    {
+      "id": "layout-004",
+      "name": "Bold Name Hero",
+      "category": "name_hero",
+      "canvas": { "width": 320, "height": 450 },
+      "layers": [
+        { "id": "decoration", "type": "decoration",   "z": 0, "locked": true },
+        { "id": "name",       "type": "text",         "z": 1, "x": 16,  "y": 18, "w": 288, "field": "full_name", "collapsible": false },
+        { "id": "accent_line","type": "shape_rect",   "z": 2, "x": 16,  "y": 84, "w": 48,  "h": 3,  "locked": false },
+        { "id": "job_title",  "type": "text",         "z": 3, "x": 16,  "y": 96, "w": 288, "field": "job_title", "collapsible": true  },
+        { "id": "company",    "type": "text",         "z": 4, "x": 16,  "y": 116,"w": 288, "field": "company",   "collapsible": true  },
+        { "id": "divider",    "type": "divider",      "z": 5, "x": 16,  "y": 138,"w": 288, "locked": true },
+        { "id": "email",      "type": "contact_row",  "z": 6, "x": 16,  "y": 150,"w": 288, "field": "email",     "collapsible": true  },
+        { "id": "phone",      "type": "contact_row",  "z": 7, "x": 16,  "y": 172,"w": 288, "field": "phone",     "collapsible": true  },
+        { "id": "website",    "type": "contact_row",  "z": 8, "x": 16,  "y": 194,"w": 288, "field": "website",   "collapsible": true  },
+        { "id": "socials",    "type": "social_group", "z": 9, "x": 16,  "y": 228,"w": 288, "collapsible": true, "max_items": 6 }
+      ]
+    },
+    {
+      "id": "layout-005",
+      "name": "Centered Profile",
+      "category": "centered",
+      "canvas": { "width": 320, "height": 450 },
+      "layers": [
+        { "id": "decoration", "type": "decoration",   "z": 0, "locked": true },
+        { "id": "avatar",     "type": "avatar",       "z": 1, "x": 130, "y": 24, "w": 60, "h": 60, "field": "avatar_url", "collapsible": false },
+        { "id": "name",       "type": "text",         "z": 2, "x": 16,  "y": 100,"w": 288, "field": "full_name", "collapsible": false },
+        { "id": "job_title",  "type": "text",         "z": 3, "x": 16,  "y": 124,"w": 288, "field": "job_title", "collapsible": true  },
+        { "id": "company",    "type": "text",         "z": 4, "x": 16,  "y": 142,"w": 288, "field": "company",   "collapsible": true  },
+        { "id": "divider",    "type": "divider",      "z": 5, "x": 60,  "y": 162,"w": 200, "locked": true },
+        { "id": "email",      "type": "contact_row",  "z": 6, "x": 16,  "y": 174,"w": 288, "field": "email",     "collapsible": true  },
+        { "id": "phone",      "type": "contact_row",  "z": 7, "x": 16,  "y": 196,"w": 288, "field": "phone",     "collapsible": true  },
+        { "id": "socials",    "type": "social_group", "z": 8, "x": 16,  "y": 228,"w": 288, "collapsible": true, "max_items": 6 }
+      ]
+    },
+    {
+      "id": "layout-006",
+      "name": "Minimal Text Only",
+      "category": "minimal_text",
+      "canvas": { "width": 320, "height": 450 },
+      "layers": [
+        { "id": "decoration", "type": "decoration",   "z": 0, "locked": true },
+        { "id": "company",    "type": "text",         "z": 1, "x": 16,  "y": 18, "w": 288, "field": "company",   "collapsible": true  },
+        { "id": "name",       "type": "text",         "z": 2, "x": 16,  "y": 36, "w": 288, "field": "full_name", "collapsible": false },
+        { "id": "accent_line","type": "shape_rect",   "z": 3, "x": 16,  "y": 96, "w": 24,  "h": 3,  "locked": false },
+        { "id": "job_title",  "type": "text",         "z": 4, "x": 48,  "y": 90, "w": 256, "field": "job_title", "collapsible": true  },
+        { "id": "divider",    "type": "divider",      "z": 5, "x": 16,  "y": 112,"w": 288, "locked": true },
+        { "id": "email",      "type": "contact_row",  "z": 6, "x": 16,  "y": 124,"w": 288, "field": "email",     "collapsible": true  },
+        { "id": "phone",      "type": "contact_row",  "z": 7, "x": 16,  "y": 146,"w": 288, "field": "phone",     "collapsible": true  },
+        { "id": "website",    "type": "contact_row",  "z": 8, "x": 16,  "y": 168,"w": 288, "field": "website",   "collapsible": true  },
+        { "id": "socials",    "type": "social_group", "z": 9, "x": 16,  "y": 202,"w": 288, "collapsible": true, "max_items": 6 }
+      ]
+    },
+    {
+      "id": "layout-007",
+      "name": "Diagonal Accent",
+      "category": "diagonal",
+      "canvas": { "width": 320, "height": 450 },
+      "layers": [
+        { "id": "decoration", "type": "decoration",   "z": 0, "locked": true },
+        { "id": "avatar",     "type": "avatar",       "z": 2, "x": 14,  "y": 14, "w": 50, "h": 50, "field": "avatar_url", "collapsible": false },
+        { "id": "logo",       "type": "image",        "z": 3, "x": 224, "y": 12, "w": 80, "h": 28, "field": "logo_url",   "collapsible": true  },
+        { "id": "name",       "type": "text",         "z": 4, "x": 74,  "y": 14, "w": 144, "field": "full_name", "collapsible": false },
+        { "id": "job_title",  "type": "text",         "z": 5, "x": 74,  "y": 36, "w": 144, "field": "job_title", "collapsible": true  },
+        { "id": "company",    "type": "text",         "z": 6, "x": 16,  "y": 80, "w": 288, "field": "company",   "collapsible": true  },
+        { "id": "divider",    "type": "divider",      "z": 7, "x": 16,  "y": 98, "w": 288, "locked": true },
+        { "id": "email",      "type": "contact_row",  "z": 8, "x": 16,  "y": 110,"w": 288, "field": "email",     "collapsible": true  },
+        { "id": "phone",      "type": "contact_row",  "z": 9, "x": 16,  "y": 132,"w": 288, "field": "phone",     "collapsible": true  },
+        { "id": "website",    "type": "contact_row",  "z": 10,"x": 16,  "y": 154,"w": 288, "field": "website",   "collapsible": true  },
+        { "id": "socials",    "type": "social_group", "z": 11,"x": 16,  "y": 188,"w": 288, "collapsible": true, "max_items": 6 }
+      ]
+    },
+    {
+      "id": "layout-008",
+      "name": "Luxury Dark",
+      "category": "luxury_dark",
+      "canvas": { "width": 320, "height": 450 },
+      "layers": [
+        { "id": "decoration", "type": "decoration",   "z": 0, "locked": true },
+        { "id": "avatar",     "type": "avatar",       "z": 1, "x": 16,  "y": 20, "w": 56, "h": 56, "field": "avatar_url", "collapsible": false },
+        { "id": "logo",       "type": "image",        "z": 2, "x": 224, "y": 18, "w": 80, "h": 28, "field": "logo_url",   "collapsible": true  },
+        { "id": "name",       "type": "text",         "z": 3, "x": 84,  "y": 20, "w": 134, "field": "full_name", "collapsible": false },
+        { "id": "job_title",  "type": "text",         "z": 4, "x": 84,  "y": 46, "w": 134, "field": "job_title", "collapsible": true  },
+        { "id": "company",    "type": "text",         "z": 5, "x": 84,  "y": 62, "w": 134, "field": "company",   "collapsible": true  },
+        { "id": "divider",    "type": "divider",      "z": 6, "x": 16,  "y": 90, "w": 288, "locked": true },
+        { "id": "email",      "type": "contact_row",  "z": 7, "x": 16,  "y": 102,"w": 288, "field": "email",     "collapsible": true  },
+        { "id": "phone",      "type": "contact_row",  "z": 8, "x": 16,  "y": 122,"w": 288, "field": "phone",     "collapsible": true  },
+        { "id": "website",    "type": "contact_row",  "z": 9, "x": 16,  "y": 142,"w": 288, "field": "website",   "collapsible": true  },
+        { "id": "address",    "type": "contact_row",  "z": 10,"x": 16,  "y": 162,"w": 288, "field": "address",   "collapsible": true  }
+      ]
+    },
+    {
+      "id": "layout-009",
+      "name": "Glassmorphic",
+      "category": "glassmorphic",
+      "canvas": { "width": 320, "height": 450 },
+      "layers": [
+        { "id": "decoration",   "type": "decoration",   "z": 0, "locked": true },
+        { "id": "glass_panel",  "type": "shape_rect",   "z": 1, "x": 12,  "y": 12, "w": 296, "h": 270, "locked": true },
+        { "id": "logo",         "type": "image",        "z": 2, "x": 224, "y": 22, "w": 72,  "h": 26,  "field": "logo_url",   "collapsible": true  },
+        { "id": "avatar",       "type": "avatar",       "z": 3, "x": 20,  "y": 22, "w": 56,  "h": 56,  "field": "avatar_url", "collapsible": false },
+        { "id": "name",         "type": "text",         "z": 4, "x": 88,  "y": 24, "w": 130, "field": "full_name", "collapsible": false },
+        { "id": "job_title",    "type": "text",         "z": 5, "x": 88,  "y": 48, "w": 130, "field": "job_title", "collapsible": true  },
+        { "id": "company",      "type": "text",         "z": 6, "x": 88,  "y": 64, "w": 130, "field": "company",   "collapsible": true  },
+        { "id": "divider",      "type": "divider",      "z": 7, "x": 20,  "y": 90, "w": 280, "locked": true },
+        { "id": "email",        "type": "contact_row",  "z": 8, "x": 20,  "y": 102,"w": 280, "field": "email",     "collapsible": true  },
+        { "id": "phone",        "type": "contact_row",  "z": 9, "x": 20,  "y": 124,"w": 280, "field": "phone",     "collapsible": true  },
+        { "id": "website",      "type": "contact_row",  "z": 10,"x": 20,  "y": 146,"w": 280, "field": "website",   "collapsible": true  },
+        { "id": "socials",      "type": "social_group", "z": 11,"x": 20,  "y": 180,"w": 280, "collapsible": true,  "max_items": 6 }
+      ]
+    },
+    {
+      "id": "layout-010",
+      "name": "Bottom Accent Bar",
+      "category": "standard_split",
+      "canvas": { "width": 320, "height": 450 },
+      "layers": [
+        { "id": "decoration", "type": "decoration",   "z": 0, "locked": true },
+        { "id": "avatar",     "type": "avatar",       "z": 1, "x": 16,  "y": 16, "w": 54, "h": 54, "field": "avatar_url", "collapsible": false },
+        { "id": "logo",       "type": "image",        "z": 2, "x": 224, "y": 14, "w": 80, "h": 28, "field": "logo_url",   "collapsible": true  },
+        { "id": "name",       "type": "text",         "z": 3, "x": 82,  "y": 16, "w": 136, "field": "full_name", "collapsible": false },
+        { "id": "job_title",  "type": "text",         "z": 4, "x": 82,  "y": 40, "w": 136, "field": "job_title", "collapsible": true  },
+        { "id": "company",    "type": "text",         "z": 5, "x": 82,  "y": 56, "w": 136, "field": "company",   "collapsible": true  },
+        { "id": "divider",    "type": "divider",      "z": 6, "x": 16,  "y": 82, "w": 288, "locked": true },
+        { "id": "email",      "type": "contact_row",  "z": 7, "x": 16,  "y": 94, "w": 200, "field": "email",     "collapsible": true  },
+        { "id": "phone",      "type": "contact_row",  "z": 8, "x": 16,  "y": 116,"w": 200, "field": "phone",     "collapsible": true  },
+        { "id": "website",    "type": "contact_row",  "z": 9, "x": 16,  "y": 138,"w": 200, "field": "website",   "collapsible": true  },
+        { "id": "socials",    "type": "social_group", "z": 10,"x": 224, "y": 94, "w": 80,  "collapsible": true, "max_items": 3 },
+        { "id": "bottom_bar", "type": "shape_rect",   "z": 11,"x": 0,   "y": 418,"w": 320, "h": 32, "locked": true }
+      ]
+    }
+]
